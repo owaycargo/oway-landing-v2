@@ -8,3 +8,4 @@ export {
   MAX_DECLARED_VALUE,
   DELIVERY_EXAMPLES,
 } from "./calculator"
+export * from "./company"

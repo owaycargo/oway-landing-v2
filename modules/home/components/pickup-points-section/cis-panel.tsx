@@ -39,16 +39,6 @@ const cisPoints: CisPoint[] = [
     priceFrom: "$12/кг",
   },
   {
-    id: "uz",
-    flag: "🇺🇿",
-    country: "Узбекистан",
-    city: "Ташкент",
-    address: "[УТОЧНИТЬ]",
-    hours: "[УТОЧНИТЬ]",
-    deliveryDays: "7–9 дней",
-    priceFrom: "$12/кг",
-  },
-  {
     id: "ru",
     flag: "🇷🇺",
     country: "Россия",

@@ -4,22 +4,31 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import {
   HeroSection,
-  PickupPointsSection,
-  ServicesSection,
+  TrustBarSection,
+  CountersSection,
+  TariffsSection,
+  ScheduleSection,
   HowItWorksSection,
   CalculatorSection,
+  AdvantagesSection,
+  NoRestrictionsSection,
+  PickupPointsSection,
+  BatchStatusSection,
+  ReviewsSection,
+  BuyoutSection,
+  PaymentSection,
+  UsResidentsSection,
+  OtherDirectionsSection,
+  AboutShortSection,
+  FaqSection,
+  FinalCtaSection,
+  StickyMobileCta,
   LeadFormSection,
 } from "@/modules/home"
 import { getSeoPage, parseKeywords, getStrapiImageUrl } from "@/lib/seo"
 
 const MarketplaceSection = dynamic(() =>
   import("@/modules/home/components/marketplace-section").then((m) => m.MarketplaceSection),
-)
-const ClientsBusinessSection = dynamic(() =>
-  import("@/modules/home/components/clients-business-section").then((m) => m.ClientsBusinessSection),
-)
-const PartnerSection = dynamic(() =>
-  import("@/modules/home/components/partner-section").then((m) => m.PartnerSection),
 )
 
 const metadataBase = new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://owaycargo.com")
@@ -28,9 +37,9 @@ export async function generateMetadata(): Promise<Metadata> {
   const seo = await getSeoPage("home")
   if (!seo) {
     return {
-      title: "OWAY CARGO — Доставка из США в Россию, Казахстан, Кыргызстан, Беларусь, Узбекистан",
+      title: "OWAY CARGO — Доставка из США в Россию, Казахстан, Кыргызстан, Беларусь",
       description:
-        "Карго-доставка из США в 5 стран СНГ. Склад в Делавэре (0% sales tax). Тариф от $12/кг. Авиа 7–21 день. Выкуп, консолидация, страхование.",
+        "Карго-доставка из США в 4 страны СНГ. Склад в Делавэре (0% sales tax). Тариф от $12/кг. Авиа 7–21 день. Выкуп, консолидация, страхование.",
       keywords: [
         "доставка из США",
         "карго из Америки",
@@ -49,7 +58,7 @@ export async function generateMetadata(): Promise<Metadata> {
       alternates: { canonical: "/" },
       openGraph: {
         title: "OWAY CARGO — Доставка из США в СНГ",
-        description: "Карго из США: от $12/кг, склад в Делавэре (0% налог), авиа 7–21 день в 5 стран.",
+        description: "Карго из США: от $12/кг, склад в Делавэре (0% налог), авиа 7–21 день в 4 страны.",
         url: "/",
         siteName: "OWAY CARGO",
         locale: "ru_RU",
@@ -58,7 +67,7 @@ export async function generateMetadata(): Promise<Metadata> {
       twitter: {
         card: "summary_large_image",
         title: "OWAY CARGO — Доставка из США в СНГ",
-        description: "Карго из США: от $12/кг, склад в Делавэре (0% налог), авиа 7–21 день в 5 стран.",
+        description: "Карго из США: от $12/кг, склад в Делавэре (0% налог), авиа 7–21 день в 4 страны.",
       },
       robots: {
         index: true,
@@ -130,17 +139,30 @@ export default function HomePage() {
   return (
     <div className="min-h-screen bg-gradient-to-b from-slate-50 to-white">
       <Header />
-      <main>
+      <main className="pb-20 md:pb-0">
         <HeroSection />
+        <TrustBarSection />
+        <CountersSection />
+        <TariffsSection />
+        <ScheduleSection />
         <HowItWorksSection />
-        <PickupPointsSection />
         <CalculatorSection />
-        <LeadFormSection />
-        <ServicesSection />
+        <AdvantagesSection />
+        <NoRestrictionsSection />
+        <PickupPointsSection />
+        <BatchStatusSection />
+        <ReviewsSection />
+        <BuyoutSection />
+        <PaymentSection />
+        <UsResidentsSection />
         <MarketplaceSection />
-        <ClientsBusinessSection />
-        <PartnerSection />
+        <OtherDirectionsSection />
+        <AboutShortSection />
+        <FaqSection />
+        <LeadFormSection />
+        <FinalCtaSection />
       </main>
+      <StickyMobileCta />
       <Footer />
     </div>
   )

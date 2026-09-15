@@ -20,7 +20,7 @@ export function FloatingContacts() {
   const { openWhatsApp } = useWhatsAppDialog()
 
   return (
-    <div className="fixed bottom-5 right-5 md:bottom-8 md:right-8 z-50 flex flex-col gap-3">
+    <div className="fixed bottom-24 right-4 md:bottom-8 md:right-8 z-50 flex flex-col gap-3">
       <button
         type="button"
         onClick={openTelegram}

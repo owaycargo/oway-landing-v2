@@ -13,7 +13,6 @@ const countries = [
   { value: "BY", label: "🇧🇾 Беларусь" },
   { value: "KZ", label: "🇰🇿 Казахстан" },
   { value: "KG", label: "🇰🇬 Кыргызстан" },
-  { value: "UZ", label: "🇺🇿 Узбекистан" },
 ]
 
 type Status = "idle" | "loading" | "success" | "error"

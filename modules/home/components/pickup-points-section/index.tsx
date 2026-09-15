@@ -3,7 +3,7 @@ import Image from "next/image"
 import { Suspense } from "react"
 import { PickupPointsTabs } from "./tabs-client"
 
-const CIS_COUNTRIES = new Set(["RU", "BY", "KZ", "KG", "UZ"])
+const CIS_COUNTRIES = new Set(["RU", "BY", "KZ", "KG"])
 
 type TabValue = "usa" | "cis"
 
